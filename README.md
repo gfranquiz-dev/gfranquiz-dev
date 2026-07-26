@@ -19,7 +19,7 @@ I am a 16-year-old developer focused on building efficient and structured soluti
 
 ### Multimedia & Productivity:
 <p align="center">
-<img src="https://cdn.simpleicons.org/kdenlive/2299EE" width="40" alt="Kdenlive" /> <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/canva/canva-original.svg" width="40" alt="Canva" /> <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/blender/blender-original.svg" width="40" alt="Blender" /> <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/notion/notion-original.svg" width="40" alt="Notion" /> <img src="https://cdn.simpleicons.org/discord/5865F2" width="40" alt="Discord" /> <img src="https://cdn.simpleicons.org/gmail/EA4335" width="40" alt="Gmail" /> <img src="https://cdn.simpleicons.org/obsstudio/FFFFFF" width="40" alt="OBS-Studio" />
+<img src="https://cdn.simpleicons.org/kdenlive/2299EE" width="40" alt="Kdenlive" /> <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/canva/canva-original.svg" width="40" alt="Canva" /> <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/blender/blender-original.svg" width="40" alt="Blender" /> <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/notion/notion-original.svg" width="40" alt="Notion" /> <img src="https://cdn.simpleicons.org/obsidian/7C3AED" width="40" alt="Obsidian" /> <img src="https://cdn.simpleicons.org/discord/5865F2" width="40" alt="Discord" /> <img src="https://cdn.simpleicons.org/gmail/EA4335" width="40" alt="Gmail" /> <img src="https://cdn.simpleicons.org/obsstudio/FFFFFF" width="40" alt="OBS-Studio" />
 </p>
 
 ### Learning:
