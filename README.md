@@ -2,10 +2,9 @@
 
 # Hi, I'm Gabriel Franquiz
 
-I am a 16-year-old developer focused on building efficient and structured solutions. I combine a strategic and analytical mindset with practical programming skills to solve real-world problems and lead work teams. 
+I am a 17-year-old developer focused on building efficient and structured solutions. I combine a strategic and analytical mindset with practical programming skills to solve real-world problems and lead work teams. 
 
-## 📍 About Me
-- Recently completed my secondary education; applying for the International Baccalaureate before university. 
+## 📍 About Me 
 - Certified in Python Programming through Stanford's **Code in Place** program.
 - Bilingual: Fluent in both Spanish and English (Advanced), also learning other languages.
 - Passionate about backend development, automation, and tech architecture; also interested in game development.
